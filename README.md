@@ -2,7 +2,7 @@
 
 A full-featured home tutoring management app — track students, attendance, payments, and generate monthly PDF reports.
 
-**Live demo**: *(your Vercel URL after deploy)*
+
 
 ---
 
